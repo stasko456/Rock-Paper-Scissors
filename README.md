@@ -1,26 +1,52 @@
-# Rock Paper Scissors Game
+# Rock-Paper-Scissors Game
 
-A simple interactive Rock, Paper, Scissors game built with JavaScript as part of **The Odin Project - JavaScript Basics** course.
-
----
-
-## 📌 Project Overview
-
-This project is a console-based game that allows a user to play a 5-round match of Rock, Paper, Scissors against the computer.
+A sleek, interactive browser-based **Rock-Paper-Scissors** game where a human player competes against a computer opponent in a best-of-5 series.
 
 ---
 
-## 📜 How `script.js` Works
+## 🚀 Tech Stack
 
-The game logic in `script.js` is structured around several primary functions:
-
-* **`getComputerChoice()`** – Uses `Math.random()` to randomly select between Rock, Paper, or Scissors for the computer.
-* **`getHumanChoice()`** – Prompts the user for input, sanitizes the string using `.trim().toLocaleLowerCase()` to handle case sensitivity, and returns the formatted choice.
-* **`playRound(humanChoice, computerChoice)`** – Compares choices using conditional logic (`if/else`) to determine who wins the round.
-* **`playGame()`** – Runs a `for` loop to play 5 rounds sequentially, updates `humanScore` and `computerScore`, and logs the progress to the console.
+- **HTML5**: Markup structure defining buttons, containers, and results presentation.
+- **CSS3**: Modern layout and styling (flexbox centering, typography using Google Fonts *Roboto*).
+- **JavaScript (ES6+)**: DOM manipulation, event delegation, state management, and random choice generation logic.
 
 ---
 
-## 🛠️ Tech Stack
+## 🎮 How It Works
 
-* **JavaScript (ES6+)** – Basic control flow, functions, loops, user prompts, and console logging.
+1. **User Selection**: The player clicks on one of three buttons (`Rock`, `Paper`, or `Scissors`).
+2. **Computer Choice**: The game uses `Math.random()` to generate a choice for the computer with equal probability:
+   - `0` $
+ightarrow$ **Rock**
+   - `1` $
+ightarrow$ **Paper**
+   - `2` $
+ightarrow$ **Scissors**
+3. **Round Evaluation**:
+   - **Tie**: Both player and computer select the same option.
+   - **Win**:
+     - Rock beats Scissors
+     - Paper beats Rock
+     - Scissors beats Paper
+   - **Loss**: Any other combination results in a computer win.
+4. **Score Tracking**: Scores increment dynamically after each round.
+5. **Game Over & Reset**: The first player to reach **5 points** wins the overall match. The score automatically resets for a fresh start.
+
+---
+
+## 🛠️ Project Structure
+
+```text
+├── index.html      # Structure & UI markup
+├── style.css       # Visual styles & responsiveness
+└── script.js       # Game logic & event listeners
+```
+
+---
+
+## 🖥️ How to Run Locally
+
+1. Clone or download the project files into a single directory.
+2. Ensure `index.html`, `style.css`, and `script.js` are in the same folder.
+3. Open `index.html` in any modern web browser (Chrome, Firefox, Safari, Edge).
+4. Click any button to start playing!
